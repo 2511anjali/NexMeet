@@ -19,7 +19,7 @@ app.use("/api/v1/users",router); //used to specify ki kis version me kis control
 
 const start = async()=>{
     app.set("mongo_user");
-    const connectionDB = await mongoose.connect("mongodb+srv://anjali25chauahn:l75N218tXdLuuTcq@cluster0.ta8nliv.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0");
+    const connectionDB = await mongoose.connect("mongourl");
     server.listen(app.get("port"),()=>{
         console.log("server is working");
     });
